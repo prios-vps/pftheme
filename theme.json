@@ -27,6 +27,16 @@
           "name": "Light",
           "slug": "light",
           "color": "#F4F4F5"
+        },
+        {
+          "name": "Test",
+          "slug": "test",
+          "color": "#FF0000"
+        },
+        {
+          "name": "Patata",
+          "slug": "chocolate",
+          "color": "#00FF00"
         }
       ]
     },

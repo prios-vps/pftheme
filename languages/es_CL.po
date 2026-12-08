@@ -1,0 +1,17 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: mi-tema\n"
+"Language: es_CL\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+
+msgid "View project"
+msgstr "Ver proyecto"
+
+msgid "Contact me"
+msgstr "Contáctame"
+
+msgid "Back to home"
+msgstr "Volver al inicio"
+
+msgid "Details"
+msgstr "Detalles"

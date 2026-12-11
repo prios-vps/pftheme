@@ -1,6 +1,7 @@
 .entry-content,
 .block-editor-block-list__layout {
-  color: var(--color-zinc-950);
+  /* color: var(--color-zinc-950); */
+  @apply text-zinc-900 dark:text-zinc-100;
   font-size: var(--text-lg);
   line-height: var(--text-lg--line-height);
 
@@ -35,7 +36,7 @@
   }
 
   :where(ul) {
-    list-style-type: disc;
+    list-style-type: '▹ ';
   }
 
   :where(ol) {
@@ -43,7 +44,15 @@
   }
 
   :where(a) {
-    color: var(--color-primary);
+    @apply text-primary;
+    background: transparent;
+    border-radius: 0.3rem;
+    padding: 0.3rem;
+    margin: -0.3rem;
+  }
+
+  :where(a):hover {
+    @apply text-light dark:text-dark bg-primary;
   }
 
   :where(li) {
